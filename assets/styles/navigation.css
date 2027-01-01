@@ -1,0 +1,324 @@
+/* ==========================================================================
+   2. Sidebar & Main Shell
+   ========================================================================== */
+aside {
+  background: var(--rail);
+  position: fixed;
+  inset: 0 auto 0 0;
+  color: #d5dfef;
+  width: var(--width);
+  padding: 27px 14px 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #374e71 transparent;
+}
+
+aside nav {overflow:auto;min-height:0;scrollbar-width:thin;scrollbar-color:#42566e transparent}
+aside header {
+  margin: 0 4px 29px;
+  gap: 9px;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: -0.35px;
+  line-height: 1.3;
+  color: #fff;
+  white-space: nowrap;
+}
+
+aside header img {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  object-fit: contain;
+  display: block;
+  flex: none;
+}
+
+aside header small {
+  display: block;
+  color: #a7bbd6;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.35px;
+  margin-top: 4px;
+}
+
+aside button {
+  background: none;
+  border: none;
+  width: 100%;
+  padding: 11px 12px;
+  margin: 2px 0;
+  gap: 13px;
+  text-align: left;
+}
+
+aside button:hover {
+  background: #ffffff0c;
+}
+
+aside button .glyph {
+  width: 20px;
+  height: 20px;
+  color: #a6bad5;
+}
+
+aside .active {
+  color: #fff;
+  background: var(--active);
+  font-weight: 600;
+}
+
+aside .active .glyph {
+  color: #94c7ff;
+}
+
+nav > button[data-mod] {
+  display: grid;
+  grid-template-columns: 20px 1fr auto;
+  column-gap: 9px;
+}
+
+nav > button:not(:first-child) {
+  margin-top: 5px;
+}
+
+nav span {
+  color: #a7b9d4;
+  margin-left: auto;
+  font-weight: 400;
+  font-size: 12px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+nav .active span {
+  color: #d8eaff;
+}
+
+nav .glyph[stroke],
+nav .lineIcon {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.subnav {
+  margin: 5px 0 7px 20px;
+  padding-left: 8px;
+  border-left: 1px solid #ffffff22;
+}
+
+.subnav button {
+  padding: 8px 9px;
+  gap: 9px;
+  font-size: 14px;
+}
+
+.subnav button.active {
+  background: var(--active);
+  box-shadow: inset 2px 0 #8cc8ef;
+  border-radius: 3px 7px 7px 3px;
+}
+
+.subnav .glyph {
+  width: 17px;
+  height: 17px;
+}
+
+.subnav span {
+  font-size: 12px;
+}
+
+#worldLink {
+  display: grid;
+  grid-template-columns: 20px 1fr auto;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 12px;
+  margin: 5px 0 2px;
+  color: inherit;
+  border-radius: 7px;
+}
+
+#worldLink:hover {
+  background: #ffffff0c;
+  text-decoration: none;
+}
+
+#worldLink svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: #a6bad5;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#worldLink .external {
+  width: 15px;
+  height: 15px;
+}
+
+.bottom {
+  margin-top: auto;
+  padding-top: 9px;
+}
+
+.bottom button {
+  font-size: 13px;
+  padding-block: 8px;
+}
+
+.bottom .glyph {
+  width: 17px;
+  height: 17px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ffffff1c;
+}
+
+main {
+  margin-left: var(--width);
+  padding: 0 var(--pad);
+  height: 100dvh;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main > * {
+  flex: none;
+}
+
+/* Vallis panorama banner */
+main .top {
+  position: relative;
+  isolation: isolate;
+  margin-inline: calc(-1 * var(--pad));
+  padding: 0 var(--pad);
+  height: clamp(88px, 11.5vh, 110px);
+  gap: 18px;
+  color: #fff;
+  background: #142339;
+  overflow: hidden;
+}
+
+.top::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  left: 18%;
+  right: 4%;
+  z-index: -2;
+  background:
+    linear-gradient(90deg, #142339 0%, #14233970 23%, #14233908 52%, #14233988 79%, #142339 100%),
+    url("../icons/vallis.png") center 81% / cover no-repeat;
+}
+
+#menu {
+  display: none;
+}
+
+.top .summary {
+  display: grid;
+  gap: 6px;
+}
+
+.top h1 {
+  font-size: 24px;
+  line-height: 1.25;
+  margin: 0;
+  letter-spacing: 0.6px;
+  font-weight: 650;
+}
+
+.completion {
+  gap: 10px;
+  font-size: 13px;
+}
+
+.top .score,
+#xp span {
+  color: #dae9fa;
+}
+
+.top .score b {
+  color: #fff;
+  font-weight: 650;
+}
+
+.scorePct {
+  color: #a7c7e8;
+  font-size: 12px;
+}
+
+.meter,
+#xp i {
+  height: 5px;
+  border-radius: 8px;
+  background: #ffffff38;
+  width: 118px;
+  display: block;
+  overflow: hidden;
+}
+
+.meter div,
+#xp em {
+  display: block;
+  height: 100%;
+  background: #87d7f6;
+  border-radius: 8px;
+}
+
+#xp {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  text-align: left;
+  column-gap: 13px;
+  row-gap: 7px;
+  padding: 9px 12px;
+  font-size: 13px;
+}
+
+#xp:hover {
+  text-decoration: none;
+}
+
+#xp b {
+  font-size: 16px;
+}
+
+#xp i {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 3px;
+}
+
+.top #xp,
+.top #menu {
+  color: #fff;
+  background: #0d1b30aa;
+  border-color: #ffffff38;
+  backdrop-filter: blur(9px);
+}
+
+.top #xp:hover,
+.top #menu:hover {
+  background: #1a3350cc;
+  border-color: #8ac8e7;
+}
+
+nav > button.active { box-shadow: inset 3px 0 #92caff; }
+nav .subnav button { color: #bdcde0; font-size: 13px; }
+nav .subnav button:is(.active,:hover) { color: white; }
+nav .subnav button.active { background: #ffffff12; }
+nav .subnav button.active .glyph { color: #a8d6ff; }

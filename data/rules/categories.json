@@ -1,0 +1,12 @@
+[
+  {"id": 0, "label": "战甲", "sources": ["Warframes"]},
+  {"id": 1, "label": "主要武器", "sources": ["Primary"]},
+  {"id": 2, "label": "次要武器", "sources": ["Secondary"]},
+  {"id": 3, "label": "近战", "sources": ["Melee"]},
+  {"id": 4, "label": "机器", "sources": ["Sentinels", "SentinelWeapons"]},
+  {"id": 5, "label": "同伴", "sources": ["Pets"]},
+  {"id": 6, "label": "载具", "sources": ["Archwing"]},
+  {"id": 7, "label": "曲翼枪械", "sources": ["Arch-Gun"]},
+  {"id": 8, "label": "曲翼近战武器", "sources": ["Arch-Melee"]},
+  {"id": 9, "label": "增幅器", "sources": []}
+]

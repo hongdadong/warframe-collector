@@ -1,0 +1,11 @@
+{
+  "items": {
+    "/Lotus/Weapons/Sentients/OperatorAmplifiers/SentTrainingAmplifier/SentAmpTrainingBarrel": "微尘增幅器"
+  },
+  "components": {
+    "Blueprint": "蓝图"
+  },
+  "modTypes": {
+    "Tektolyst Artifact Mod": "古董"
+  }
+}

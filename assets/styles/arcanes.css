@@ -1,0 +1,104 @@
+/* ==========================================================================
+   6. Module: Arcanes
+   ========================================================================== */
+#table.arc :is(th, td):nth-child(2) {
+  text-align: left;
+}
+
+#table.arc :is(th, td):nth-child(3) {
+  text-align: center;
+}
+
+.arcEffect {
+  white-space: normal;
+  line-height: 1.6;
+}
+
+.mobilePack {display:none}
+#table button.packBadge[aria-pressed=true] {background:#e1ecfb;color:var(--focus)}
+
+/* Arcane Quantity Stepper */
+:is(#table,#partTip) .step {
+  position: relative;
+  display: inline-flex;
+  vertical-align: middle;
+  gap: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+:is(#table,#partTip) .step input {
+  background: none;
+  scroll-margin: 52px;
+  width: 34px;
+  height: 30px;
+  border: 0;
+  outline: none;
+  text-align: right;
+  padding: 2px;
+  font: 600 13px system-ui;
+}
+
+:is(#table,#partTip) .step input:focus {
+  outline: 2px solid var(--focus);
+  border-radius: 5px;
+}
+
+:is(#table,#partTip) .step[data-empty="true"] input {
+  color: var(--low);
+  font-weight: 400;
+}
+
+:is(#table,#partTip) .step.filled input {
+  color: var(--ok);
+}
+
+:is(#table,#partTip) .step .fillTarget {
+  background: none;
+  border: 0;
+  color: var(--low);
+  width: 36px;
+  height: 30px;
+  padding: 0;
+  justify-content: center;
+  font: 13px system-ui;
+  margin-right: 3px;
+}
+
+:is(#table,#partTip) .step .fillTarget:hover,
+:is(#table,#partTip) .step input:hover {
+  background: var(--tint);
+  color: var(--focus);
+  border-radius: 5px;
+}
+
+:is(#table,#partTip) .step button[data-delta] {
+  justify-content: center;
+  width: 28px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  color: var(--sub);
+  background: var(--pale);
+}
+
+:is(#table,#partTip) .step button[data-delta="-1"] {
+  border-radius: 6px 0 0 6px;
+}
+
+:is(#table,#partTip) .step button[data-delta="1"] {
+  border-left: 1px solid var(--line);
+  border-radius: 0 6px 6px 0;
+}
+
+:is(#table,#partTip) .step button[data-delta]:hover:enabled {
+  background: var(--tint);
+  color: var(--focus);
+}
+
+:is(#table,#partTip) .step .glyph {
+  width: 14px;
+  height: 14px;
+}

@@ -1,0 +1,174 @@
+/* ==========================================================================
+   3. Tabs, Toolbar & Controls
+   ========================================================================== */
+.tools {
+  height: 48px;
+  border-bottom: 1px solid var(--line);
+  gap: 16px;
+}
+
+.tabs {
+  gap: 26px;
+  height: 100%;
+  flex: 1;
+}
+
+.tabs button {
+  border: none;
+  background: none;
+  color: var(--sub);
+  height: 100%;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  padding: 0 2px;
+}
+
+.tabs button.active {
+  font-weight: 600;
+  color: var(--focus);
+  border-color: var(--focus);
+}
+
+.tabs span {
+  color: var(--low);
+  margin-left: 6px;
+  font-size: 12px;
+  font-weight: 450;
+}
+
+#mobileSort {
+  display: none;
+}
+
+.viewpair {
+  gap: 3px;
+  background: var(--pale);
+  padding: 3px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+}
+
+.viewpair button {
+  padding: 5px 9px;
+  background: none;
+  display: flex;
+  color: var(--sub);
+  border: none;
+  border-radius: 5px;
+}
+
+.viewpair svg {
+  width: 18px;
+  height: 18px;
+}
+
+.viewpair button[aria-pressed="true"] {
+  background: var(--bg);
+  color: var(--focus);
+  box-shadow: 0 1px 4px #15274a20;
+}
+
+.bar {
+  flex-wrap: wrap;
+}
+
+.controls {
+  padding: 12px 0;
+  font-size: 13px;
+}
+
+.search {
+  position: relative;
+  flex: 1;
+  max-width: 390px;
+}
+
+.search svg {
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  width: 18px;
+  color: var(--low);
+}
+
+.search input {
+  padding-left: 39px;
+  background: var(--bg);
+  border-color: #dce4ef;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+  width: 100%;
+  transition: border-color 0.14s, box-shadow 0.14s;
+}
+
+.search input:focus {
+  border-color: var(--focus);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+  outline: none;
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filters select {
+  padding: 7px 10px;
+  font-size: 13px;
+  background: var(--bg);
+  border-color: #dce4ef;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+#market,
+#sync {
+  gap: 7px;
+}
+
+#market {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--sub);
+}
+
+#market:hover {
+  background: var(--bg);
+  border-color: var(--line);
+}
+
+#priceInfo {
+  margin-left: auto;
+  color: var(--low);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+#sync {border:0;background:#27272a;color:white;font-weight:550}
+#sync:hover {background:#404045}
+
+:is(#msg, #priceStatus):not(:empty) {
+  font-size: 13px;
+  margin-bottom: 12px;
+  color: var(--focus);
+}
+
+#table button:is(.packBadge, .state[aria-pressed]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  min-width: 48px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--sub);
+  background: #f0f3f7;
+  white-space: nowrap;
+}
+
+#table button:is(.packBadge, .state[aria-pressed]):is(:hover, :focus-visible) {
+  background: #e1ecfb;
+  color: var(--focus);
+}

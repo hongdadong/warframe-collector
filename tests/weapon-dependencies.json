@@ -1,0 +1,148 @@
+{
+  "/Lotus/Weapons/Tenno/Bows/PrimeDerelictCernos/DerelictCernos": {
+    "/Lotus/Weapons/Infested/Bow/InfCernosBow/InfCernos": 1
+  },
+  "/Lotus/Weapons/Infested/Bow/InfCernosBow/InfCernos": {
+    "/Lotus/Weapons/Tenno/Bows/AntlerBow/AntlerBow": 1
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrnCannon/GrnCannonWeapon": {
+    "/Lotus/Weapons/Grineer/LongGuns/GrineerFlakCannon/FlakCannon": 1
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/DrakeRifle/DrakeRifle": {
+    "/Lotus/Weapons/Tenno/Rifle/SemiAutoRifle": 1
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/Miter/TnoMiter": {
+    "/Lotus/Weapons/Tenno/ThrowingWeapons/TennoStars": 1,
+    "/Lotus/Weapons/Grineer/LongGuns/GrineerSawbladeGun/SawBladeGun": 1
+  },
+  "/Lotus/Weapons/Grineer/Pistols/GrnDWUniques/GrnTwinKohmaks": {
+    "/Lotus/Weapons/Grineer/Pistols/GrnKohmPistol/GrnKohmPistol": 2
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrineerAssaultRifle/TwinGrakatas": {
+    "/Lotus/Weapons/Grineer/LongGuns/GrineerAssaultRifle/GrnAssaultRifle": 2
+  },
+  "/Lotus/Weapons/Tenno/Akimbo/AkimboViperPistols": {
+    "/Lotus/Weapons/Grineer/GrineerPistol/GrineerLightPistol": 2
+  },
+  "/Lotus/Weapons/Grineer/Pistols/GrnTorpedoPistol/GrnTorpedoPistol": {
+    "/Lotus/Weapons/Grineer/GrineerPistol/GrnHeavyPistol": 1
+  },
+  "/Lotus/Weapons/Tenno/Akimbo/DualVastos": {
+    "/Lotus/Weapons/Tenno/Pistol/RevolverPistol": 2
+  },
+  "/Lotus/Weapons/Tenno/Pistols/PrimeVasto/AkPrimeVasto/AkPrimeVastoPistol": {
+    "/Lotus/Weapons/Tenno/Pistols/PrimeVasto/PrimeVastoPistol": 2
+  },
+  "/Lotus/Weapons/Tenno/Akimbo/AkimboAutoPistols": {
+    "/Lotus/Weapons/Tenno/Pistol/AutoPistol": 2
+  },
+  "/Lotus/Weapons/Tenno/Akimbo/AkimboBolto": {
+    "/Lotus/Weapons/Tenno/Pistol/CrossBow": 2
+  },
+  "/Lotus/Weapons/Tenno/Pistol/CrossBow": {
+    "/Lotus/Weapons/Tenno/Pistol/Pistol": 1
+  },
+  "/Lotus/Weapons/Tenno/Pistols/TigrisRedeemerSetPistol/TnoBladedPistols": {
+    "/Lotus/Weapons/Tenno/Akimbo/AkimboBolto": 1,
+    "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualShortSword": 1
+  },
+  "/Lotus/Weapons/Tenno/Pistols/QuillDartgun/QuillDartGunWeapon": {
+    "/Lotus/Weapons/Tenno/Pistol/CrossBow": 1,
+    "/Lotus/Weapons/Grineer/GrineerPistol/GrineerLightPistol": 1
+  },
+  "/Lotus/Weapons/Tenno/Pistols/SomaSidearm/AkimboSomaPistols": {
+    "/Lotus/Weapons/Tenno/Pistols/TennoUzi/TennoUzi": 1
+  },
+  "/Lotus/Weapons/Tenno/Akimbo/AkimboShotGun": {
+    "/Lotus/Weapons/Tenno/Pistol/HandShotGun": 2
+  },
+  "/Lotus/Weapons/Tenno/Akimbo/PrimeAkimboShotGun": {
+    "/Lotus/Weapons/Tenno/Pistol/BroncoPrime": 2
+  },
+  "/Lotus/Weapons/Corpus/Pistols/CorpusMinigun/DualCorpusMinigun": {
+    "/Lotus/Weapons/Corpus/Pistols/CorpusMinigun/CorpusMinigun": 2
+  },
+  "/Lotus/Weapons/Tenno/Akimbo/AkLexPistols": {
+    "/Lotus/Weapons/Tenno/Pistol/HeavyPistol": 2
+  },
+  "/Lotus/Weapons/Tenno/Akimbo/AkLexPrimePistols": {
+    "/Lotus/Weapons/Tenno/Pistols/PrimeLex/PrimeLex": 2
+  },
+  "/Lotus/Weapons/Tenno/Akimbo/DualMagnus": {
+    "/Lotus/Weapons/Tenno/Pistols/Magnum/Magnum": 2
+  },
+  "/Lotus/Weapons/Tenno/Akimbo/DualMagnusPrime": {
+    "/Lotus/Weapons/Tenno/Pistols/PrimeMagnus/PrimeMagnusWeapon": 2
+  },
+  "/Lotus/Weapons/Tenno/Melee/Staff/SingleStaff": {
+    "/Lotus/Weapons/Tenno/Melee/Staff/Staff": 1
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnEgyptSwd/DualGrnEgyptSwdWeapon": {
+    "/Lotus/Weapons/Grineer/Melee/GrnEgyptSwd/GrnEgyptSwdWeapon": 2
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnDualFireAxe/GrnDualFireAxe": {
+    "/Lotus/Weapons/Grineer/Pistols/HeatGun/GrnHeatGun": 1,
+    "/Lotus/Weapons/Tenno/Melee/Axe/DualAxeWeapon": 1
+  },
+  "/Lotus/Weapons/Tenno/Melee/DualKamas/DualKamas": {
+    "/Lotus/Weapons/Tenno/Melee/DualKamas/SingleKama": 2
+  },
+  "/Lotus/Weapons/Tenno/Melee/Nunchaku/TnoNunchaku/TnoNunchaku": {
+    "/Lotus/Weapons/Tenno/Melee/Nunchaku/Nunchaku/Nunchaku": 1
+  },
+  "/Lotus/Weapons/Orokin/BallasSword/BallasSwordWeapon": {
+    "/Lotus/Weapons/Tenno/Melee/Swords/GreatSword/TennoGreatSword": 1
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnTrident/GrnTridentWeapon": {
+    "/Lotus/Weapons/Tenno/Melee/Staff/GrnStaff": 1
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoGreatSword": {
+    "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoSmallSword": 1
+  },
+  "/Lotus/Weapons/Tenno/Melee/Staff/MonkSpade/TnoMonkStaff": {
+    "/Lotus/Weapons/Tenno/Melee/Staff/Staff": 1,
+    "/Lotus/Weapons/Tenno/ThrowingWeapons/Kunai": 1
+  },
+  "/Lotus/Weapons/Tenno/Melee/Gunblade/TnoGunblade": {
+    "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualShortSword": 1,
+    "/Lotus/Weapons/Tenno/Pistol/RevolverPistol": 1
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/DarkSword/DarkSwordDaggerHybridWeapon": {
+    "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualShortSword": 1
+  },
+  "/Lotus/Weapons/Infested/Melee/TipedoStaff/InfTipedoStaff": {
+    "/Lotus/Weapons/Tenno/Melee/Staff/MonkSpade/TnoMonkStaff": 1
+  },
+  "/Lotus/Weapons/Infested/Melee/InfWFAccompanyingSparring/InfestedKogake": {
+    "/Lotus/Weapons/Tenno/Melee/BrassKnuckles/BrassKnuckles": 1
+  },
+  "/Lotus/Weapons/Tenno/Melee/Gunblade/GunbladeAutomatic/TnoGunbladeAutomatic": {
+    "/Lotus/Weapons/Tenno/Pistols/TennoUzi/TennoUzi": 1
+  },
+  "/Lotus/Weapons/Tenno/Melee/Tonfa/Boltonfa/Boltonfa": {
+    "/Lotus/Weapons/Tenno/Rifle/BoltoRifle": 1,
+    "/Lotus/Weapons/Tenno/Melee/Tonfa/TonfaContestWinner/TennoTonfa": 1
+  },
+  "/Lotus/Weapons/Tenno/Melee/Hammer/IceHammer/IceHammer": {
+    "/Lotus/Weapons/Tenno/Melee/Maces/PaladinMace/PaladinMaceWeapon": 1
+  },
+  "/Lotus/Weapons/Cephalon/Melee/Hammer/CephHammerWeapon": {
+    "/Lotus/Weapons/Syndicates/CephalonSuda/Pistols/CSDroidArray": 1
+  },
+  "/Lotus/Weapons/Tenno/Melee/Gauntlet/BrawlerKnuckles/BrawlerKnuckles": {
+    "/Lotus/Weapons/Tenno/Melee/Gauntlet/Gauntlet": 1
+  },
+  "/Lotus/Weapons/Tenno/Melee/Soma/SomaDualKamas": {
+    "/Lotus/Weapons/Tenno/Melee/DualKamas/DualKamas": 1
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrineerClaws/GrnClaws": {
+    "/Lotus/Weapons/Tenno/Melee/Gauntlet/Gauntlet": 1,
+    "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/DualCleaverWeapon": 1
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/LowKatana": {
+    "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/Katana": 1
+  },
+  "/Lotus/Weapons/Tenno/Archwing/Melee/GrnArchHand/GrnArchHandWeapon": {
+    "/Lotus/Weapons/Tenno/Melee/Fist/Fist": 1
+  }
+}

@@ -1,0 +1,8 @@
+__pycache__/
+_site/
+dist/
+node_modules/
+scripts/.cache/
+/assets/data/core-data.js
+/assets/data/mods.js
+/assets/data/rivens.js

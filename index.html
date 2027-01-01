@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warframe Collector</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/collector.svg">
+  <link rel="stylesheet" href="assets/styles/base.css">
+  <link rel="stylesheet" href="assets/styles/navigation.css">
+  <link rel="stylesheet" href="assets/styles/controls.css">
+  <link rel="stylesheet" href="assets/styles/tables.css">
+  <link rel="stylesheet" href="assets/styles/equipment.css">
+  <link rel="stylesheet" href="assets/styles/parts.css">
+  <link rel="stylesheet" href="assets/styles/arcanes.css">
+  <link rel="stylesheet" href="assets/styles/mods.css">
+  <link rel="stylesheet" href="assets/styles/rivens.css">
+  <link rel="stylesheet" href="assets/styles/responsive.css">
+  <link rel="stylesheet" href="assets/styles/dialog.css">
+</head>
+<body>
+  <aside>
+    <header>
+      <img src="assets/icons/collector.svg" alt="">
+      <div>Warframe Collector<small id="gameVersion"></small></div>
+    </header>
+    <nav id="nav"></nav>
+    <a id="worldLink" href="https://worldstate.wf.wiki/" target="_blank" rel="noopener noreferrer" title="在新标签页打开 wf.wiki">
+      <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>
+      世界状态
+      <svg class="external" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+    </a>
+    <div class="bottom">
+      <hr>
+      <button id="exportBtn" type="button">
+        <svg aria-hidden="true" class="glyph"><use href="#sym-download-simple"/></svg>导出备份
+      </button>
+      <button id="importBtn" type="button">
+        <svg aria-hidden="true" class="glyph"><use href="#sym-upload-simple"/></svg>导入备份
+      </button>
+      <button id="creditsBtn" type="button">
+        <svg class="glyph" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7">
+          <circle cx="12" cy="12" r="9" fill="none"/>
+          <path d="M12 11v6M12 7v2"/>
+        </svg>关于与署名
+      </button>
+      <input type="file" hidden id="importFile" accept=".json">
+    </div>
+  </aside>
+
+  <main>
+    <div class="top row">
+      <button id="menu" type="button">
+        <svg aria-hidden="true" class="glyph"><use href="#sym-list"/></svg>分类
+      </button>
+      <div class="summary" id="summary"></div>
+      <button id="xp" class="flat push" type="button"></button>
+    </div>
+
+    <div class="tools">
+      <div id="tabs" class="tabs"></div>
+      <select id="mobileSort" aria-label="排序"></select>
+      <div class="viewpair" id="viewpair">
+        <button id="rowsBtn" type="button" title="列表" aria-label="列表">
+          <svg width="24" height="24" aria-hidden="true" viewBox="0 0 256 256">
+            <path fill="currentColor" d="M208 136H48a16 16 0 0 0-16 16v40a16 16 0 0 0 16 16h160a16 16 0 0 0 16-16v-40a16 16 0 0 0-16-16m0 56H48v-40h160zm0-144H48a16 16 0 0 0-16 16v40a16 16 0 0 0 16 16h160a16 16 0 0 0 16-16V64a16 16 0 0 0-16-16m0 56H48V64h160z"/>
+          </svg>
+        </button>
+        <button id="tilesBtn" type="button" title="图鉴" aria-label="图鉴">
+          <svg width="24" height="24" aria-hidden="true" viewBox="0 0 256 256">
+            <path fill="currentColor" d="M104 40H56a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16m0 64H56V56h48zm96-64h-48a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16m0 64h-48V56h48zm-96 32H56a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16v-48a16 16 0 0 0-16-16m0 64H56v-48h48zm96-64h-48a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16v-48a16 16 0 0 0-16-16m0 64h-48v-48h48z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="bar controls">
+      <div class="search">
+        <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none">
+          <circle cx="10" cy="10" r="7"/>
+          <path d="m15 15 6 6"/>
+        </svg>
+        <input id="search" type="search">
+      </div>
+      <div id="extraFilters" class="filters" hidden></div>
+      <div id="priceInfo"></div>
+      <button id="market" type="button"></button>
+      <button id="sync" type="button">
+        <svg aria-hidden="true" class="glyph"><use href="#sym-arrows-clockwise"/></svg>同步价格
+      </button>
+    </div>
+
+    <div id="priceStatus" role="status"></div>
+    <div id="msg" role="status"></div>
+
+    <div class="scroll" id="scroll">
+      <table id="table">
+        <thead id="head"></thead>
+        <tbody id="list"></tbody>
+      </table>
+      <div id="customView" hidden></div>
+    </div>
+  </main>
+
+  <dialog id="modal"><form id="form"></form></dialog>
+
+  <script src="assets/app/icons.js"></script>
+  <script src="assets/data/core-data.js"></script>
+  <script src="assets/app/store.js"></script>
+  <script src="assets/app/market.js"></script>
+  <script src="assets/app/catalog.js"></script>
+  <script src="assets/app/views.js"></script>
+  <script src="assets/app/mastery.js"></script>
+  <script src="assets/app/priceSync.js"></script>
+  <script src="assets/app/listView.js"></script>
+  <script src="assets/app/core.js"></script>
+  <script src="assets/app/modules/equipmentParts.js"></script>
+  <script src="assets/app/modules/equipment.js"></script>
+  <script src="assets/app/modules/arcanes.js"></script>
+  <script src="assets/app/modules/mods.js"></script>
+  <script src="assets/app/rivenMath.js"></script>
+  <script src="assets/app/modules/rivenVault.js"></script>
+  <script src="assets/app/modules/rivens.js"></script>
+</body>
+</html>

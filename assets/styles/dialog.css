@@ -1,0 +1,283 @@
+dialog {
+  color: var(--fg);
+  width: min(520px, 96vw);
+  max-height: 93dvh;
+  padding: 26px;
+  border-radius: 17px;
+  border: 1px solid var(--line);
+  box-shadow: 0 20px 80px #10101d30;
+}
+
+dialog::backdrop {
+  background: #16142066;
+  backdrop-filter: blur(3px);
+}
+
+form > strong {
+  font-size: 20px;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 13px 0;
+  color: var(--sub);
+  font-size: 13px;
+}
+
+label input, label textarea, label select {
+  width: 70%;
+  padding: 10px 12px;
+  color: var(--fg);
+  background: var(--pale);
+  border: 1px solid transparent;
+}
+
+label textarea {
+  resize: vertical;
+  line-height: 1.65;
+}
+
+form label:has(textarea) {
+  align-items: start;
+}
+
+form .bar {
+  justify-content: flex-end;
+  margin: 22px 0 0;
+}
+
+form .bar button {
+  margin: 0;
+  padding: 8px 20px;
+}
+
+summary {
+  color: var(--focus);
+  padding: 8px 0;
+}
+
+.credits {
+  max-height: 45vh;
+  overflow: auto;
+  font-size: 12px;
+  color: var(--sub);
+  white-space: pre-line;
+  margin: 10px 0 18px;
+}
+
+/* Mastery XP dialog */
+dialog:has(#estimate) {
+  width: min(1160px, 96vw);
+  padding: 24px 26px;
+  border-radius: 14px;
+}
+
+#estimate {
+  margin-top: 14px;
+  padding: 16px 18px;
+  border-radius: 11px;
+  background: var(--pale);
+  border: 1px solid var(--line);
+}
+
+.xpHeroTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+  flex-wrap: wrap;
+}
+
+.xpRankBlock {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.xpRankBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: var(--focus);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.xpRankBlock b {
+  font-size: 19px;
+  color: var(--fg);
+}
+
+.xpCapTotal {
+  font-size: 13px;
+  color: var(--sub);
+}
+
+.xpNextBlock {
+  text-align: right;
+  font-size: 13px;
+  color: var(--sub);
+}
+
+.xpNextBlock b {
+  color: var(--focus);
+}
+
+.xpNextBlock small {
+  display: block;
+  margin-top: 2px;
+}
+
+#estimate .meter {
+  width: 100%;
+  margin: 12px 0 0;
+  height: 6px;
+  background: var(--line);
+}
+
+#estimate .meter div {
+  background: var(--focus);
+  transition: width 0.16s ease;
+}
+
+.gridXP {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.xpGroup {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+  background: var(--bg);
+}
+
+.xpGroup h3 { margin: 0 0 10px; font-size: 14px; }
+.xpair, .xpColumns {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 84px 84px;
+  align-items:center;
+  padding:6px 2px;
+  font-size:13px;
+  min-height:44px;
+  border-bottom:1px solid var(--line);
+}
+.xpColumns { color:var(--low);text-align:right;min-height:30px;background:var(--pale) }
+.xpColumns span {padding-right:5px}
+.xpColumns span:first-child {text-align:left}
+.xpair small {grid-column:1/-1}
+.gridXP {margin-top:16px}
+
+.xpair input {
+  padding: 3px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: right;
+  width: 100%;
+  color: var(--fg);
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: text;
+}
+
+.xpair .c {
+  font-weight: 450;
+  color: var(--sub);
+}
+
+.xpair input:hover, .xpair input:focus {
+  background: var(--bg);
+  border-color: var(--line);
+  color: var(--fg);
+  outline-offset: 0;
+}
+
+.xpair.reached {
+  background: var(--mint);
+}
+
+.xpair.reached .xname,
+.xpair.reached .e {
+  color: var(--ok);
+}
+
+.xpair small {
+  display: block;
+  margin-top: 4px;
+}
+
+.xpair small:empty {
+  display: none;
+}
+
+.invalid {
+  border-color: #c24d3c;
+}
+
+.invalid input {
+  border-color: #c24d3c;
+}
+
+.invalid small, #xnotice {
+  color: #ad3f2f;
+}
+
+.night .invalid small, .night #xnotice {
+  color: #ffac98;
+}
+
+form:not(:has(.invalid)) #xnotice {
+  color: var(--sub);
+}
+
+.main:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@media (max-width: 1120px) and (min-width: 761px) {
+  dialog:has(#estimate) { padding: 18px; width: min(880px, 97vw); }
+  .gridXP { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .gridXP .xpGroup:last-child { grid-column: 1 / -1; }
+}
+
+@media (max-width: 820px) {
+  form .bar {
+    position: sticky;
+    bottom: -16px;
+    background: var(--bg);
+    padding: 10px 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .gridXP { grid-template-columns: 1fr; gap: 10px; }
+  dialog:has(#estimate) { padding: 14px; }
+  .xpNextBlock { text-align: left; }
+  .xpair input { width: 100%; font-size: 12px; scroll-margin: 83px; }
+  form:has(#estimate) .bar { bottom: -14px; }
+}
+
+.aboutTitle{display:flex;justify-content:space-between;align-items:center;font-size:20px}
+.aboutTitle button{width:32px;height:32px;padding:0;border:0;background:var(--pale);font:22px system-ui;color:var(--sub)}
+.aboutPanel h3{font-size:13px;color:var(--sub);margin:22px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.aboutPanel dl{display:grid;grid-template-columns:minmax(6.25em,max-content) minmax(0,1fr);gap:12px;font-size:13px;line-height:1.6;margin:0}
+.aboutPanel dt{color:var(--sub);white-space:nowrap}
+.aboutPanel dd{color:var(--fg)}
+.aboutPanel dd{margin:0;overflow-wrap:anywhere}
+.aboutPanel a{color:var(--focus);text-decoration:none}
+.aboutPanel a:hover{text-decoration:underline}
+
+@media(max-width:420px){
+  .xpGroup{padding:7px}
+  .xpair,.xpColumns{grid-template-columns:minmax(0,1fr) 72px 72px}
+  .xpair input{width:100%;padding-inline:2px}
+}

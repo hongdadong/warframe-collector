@@ -1,0 +1,75 @@
+{
+  "disposition": 1.2,
+  "variantPrefixes": [
+    "MK1-",
+    "Kuva ",
+    "Tenet ",
+    "Coda ",
+    "Prisma ",
+    "Dex ",
+    "Mara ",
+    "Synoid ",
+    "Telos ",
+    "Vaykor ",
+    "Rakta ",
+    "Secura ",
+    "Sancti ",
+    "Carmine "
+  ],
+  "variantSuffixes": [
+    "Prime",
+    "Wraith",
+    "Vandal",
+    "Umbra"
+  ],
+  "separateFamilies": [
+    "Dex Dakra"
+  ],
+  "familyAliases": {
+    "Dex Furis": "Afuris",
+    "Prisma Dual Decurions": "Dual Decurion",
+    "Ceti Lacera": "Lacera",
+    "Prime Laser Rifle": "Laser Rifle",
+    "Pangolin Prime": "Pangolin Sword"
+  },
+  "pairedWeapons": {
+    "/Lotus/Weapons/Tenno/Bayonet/TnBayonetRifleWeapon": "/Lotus/Weapons/Tenno/Bayonet/TnBayonetMeleeWeapon"
+  },
+  "combos": {
+    "2+0-": {
+      "label": "2 正 0 负",
+      "posCount": 2,
+      "hasNeg": false,
+      "pos": 0.99,
+      "neg": 0
+    },
+    "2+1-": {
+      "label": "2 正 1 负",
+      "posCount": 2,
+      "hasNeg": true,
+      "pos": 1.2375,
+      "neg": -0.495
+    },
+    "3+0-": {
+      "label": "3 正 0 负",
+      "posCount": 3,
+      "hasNeg": false,
+      "pos": 0.75,
+      "neg": 0
+    },
+    "3+1-": {
+      "label": "3 正 1 负",
+      "posCount": 3,
+      "hasNeg": true,
+      "pos": 0.9375,
+      "neg": -0.75
+    }
+  },
+  "types": {
+    "rifle": "步枪（含弓 / 狙击）",
+    "shotgun": "霰弹枪",
+    "pistol": "手枪（含组合枪）",
+    "melee": "近战（含 Zaw）",
+    "archgun": "曲翼枪械"
+  }
+}

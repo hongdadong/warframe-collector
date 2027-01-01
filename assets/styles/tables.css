@@ -1,0 +1,174 @@
+/* ==========================================================================
+   4. Shared Table, Links & Inline Controls
+   ========================================================================== */
+main .scroll {
+  flex: 1;
+  overflow: auto;
+  min-height: 180px;
+  margin-bottom: 14px;
+  scrollbar-color: #cbd5e1 transparent;
+  scrollbar-width: thin;
+}
+
+table {
+  width: 100%;
+  border-spacing: 0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+th, td {
+  border-bottom: 1px solid var(--line-soft);
+  padding: 10px 12px;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+th {
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: var(--pale);
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+  letter-spacing: 0.2px;
+  color: var(--low);
+}
+
+th:first-child {
+  border-radius: 0;
+}
+
+th:last-child {
+  border-radius: 0;
+}
+
+th button {
+  padding: 4px 0;
+  color: inherit;
+  display: inline-flex;
+  gap: 3px;
+  align-items: center;
+  background: none;
+  border: none;
+  font-weight: inherit;
+}
+
+th:not([aria-sort="none"]) button,
+th button:hover {
+  color: var(--focus);
+}
+
+th button .glyph {
+  width: 13px;
+  height: 13px;
+}
+
+td:last-child,
+th:last-child {
+  text-align: right;
+}
+
+#table :is(th, td):nth-last-child(2) {
+  text-align: right;
+}
+
+td small {
+  display: block;
+}
+
+#table td:nth-last-child(2) a {
+  color: var(--fg);
+  font-weight: 550;
+}
+
+.moreRow td {
+  text-align: center !important;
+  padding: 14px;
+  border-bottom: none;
+}
+
+.aname {
+  border: none;
+  background: none;
+  padding: 0;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  gap: 9px;
+  line-height: 1.55;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.titleText {
+  min-width: 0;
+  line-height: 1.5;
+}
+
+.titleText small,
+.type {
+  margin-top: 2px;
+  font-weight: 400;
+  color: var(--low);
+}
+
+.mod-name-row {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.itemLinks {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+  gap: 4px;
+  flex: none;
+}
+
+.linksCell {
+  white-space: nowrap;
+  text-align: right;
+}
+
+#list a.iconLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  color: var(--low);
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: color 0.12s, background-color 0.12s, border-color 0.12s;
+}
+
+#list .iconLink .lineIcon {
+  width:17px;
+  height:17px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.7;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+#list .iconLink:is(:hover,:focus-visible){color:var(--focus);background:var(--tint)}
+#list .dropLink:is(:hover,:focus-visible){color:var(--ok);background:var(--mint)}
+
+#table :is(.mod-fx, .arcEffect, .acquired) {
+  font-weight: 400;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--sub);
+}

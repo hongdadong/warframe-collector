@@ -1,0 +1,133 @@
+/* ==========================================================================
+   1. Tokens, Reset & Base Controls
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  --bg: #ffffff;
+  --canvas: #ffffff;
+  --fg: #1b2a3c;
+  --sub: #526276;
+  --low: #637186;
+  --line: #e8e8ec;
+  --line-soft: #efeff1;
+  --pale: #f8f9fa;
+  --tint: #eff3f8;
+  --hover: #f8f9fa;
+  --focus: #3568a8;
+  --ok: #168461;
+  --mint: #e8f6ef;
+  --warn: #c2410c;
+  --switch: #cbd5e1;
+  --rail: #142235;
+  --active: #294665;
+  --pad: clamp(18px, 2.8vw, 48px);
+  --width: 236px;
+
+  margin: 0;
+  color: var(--fg);
+  background: var(--canvas);
+  font: 14px/1.5 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+[hidden] {
+  display: none !important;
+}
+
+button, input, select, textarea, dialog {
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--bg);
+  padding: 8px 12px;
+  min-width: 0;
+}
+
+button, summary, select {
+  cursor: pointer;
+}
+
+button {
+  white-space: nowrap;
+}
+
+button:hover {
+  background: var(--hover);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.main {
+  background: #245dbb;
+  color: #fff;
+  border-color: transparent;
+}
+
+.main:hover {
+  background: #1c4fa5;
+}
+
+a, .flat {
+  color: var(--focus);
+  text-decoration: none;
+}
+
+.flat {
+  border: none;
+  background: none;
+  padding: 4px;
+}
+
+.flat:hover, a:hover {
+  text-decoration: underline;
+}
+
+small, .dim {
+  color: var(--low);
+  font-size: 12px;
+}
+
+.glyph {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  vertical-align: middle;
+}
+
+.push {
+  margin-left: auto;
+}
+
+.emptyValue {
+  font: 400 14px/1.5 system-ui;
+  color: var(--low);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+header, aside button, .row, .tools, .tabs, .bar, .summary, .completion,
+.viewpair, #sync, #market, .aname, .step, .step button, .xhead b {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

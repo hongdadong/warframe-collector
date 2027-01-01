@@ -1,0 +1,283 @@
+{
+  "discovery": {
+    "siroccoId": "/Lotus/Weapons/Operator/Pistols/DrifterPistol/DrifterPistolPlayerWeapon",
+    "excludeNames": [
+      "Excalibur Prime",
+      "Skana Prime",
+      "Lato Prime"
+    ],
+    "excludePathContains": [
+      "DoppelgangerGrimoire"
+    ]
+  },
+  "systems": [
+    {
+      "id": "kdrives",
+      "match": {
+        "pathContains": [
+          "/HoverboardParts/"
+        ]
+      },
+      "fixedPart": {
+        "key": "board"
+      },
+      "choiceParts": [
+        {
+          "key": "reactor",
+          "slot": "反应堆",
+          "paths": [
+            "/HoverboardParts/PartComponents/"
+          ],
+          "idSuffix": "Engine"
+        },
+        {
+          "key": "nose",
+          "slot": "机鼻",
+          "paths": [
+            "/HoverboardParts/PartComponents/"
+          ],
+          "idSuffix": "Front"
+        },
+        {
+          "key": "jet",
+          "slot": "喷射器",
+          "paths": [
+            "/HoverboardParts/PartComponents/"
+          ],
+          "idSuffix": "Jet"
+        }
+      ]
+    },
+    {
+      "id": "kuva",
+      "match": {
+        "enPrefix": [
+          "Kuva "
+        ],
+        "zhPrefix": [
+          "赤毒·"
+        ]
+      },
+      "clearParts": true
+    },
+    {
+      "id": "tenet",
+      "match": {
+        "enPrefix": [
+          "Tenet "
+        ],
+        "zhPrefix": [
+          "信条·"
+        ]
+      },
+      "clearParts": true
+    },
+    {
+      "id": "coda",
+      "match": {
+        "enWord": [
+          "Coda"
+        ],
+        "zhPrefix": [
+          "终幕·"
+        ]
+      },
+      "clearParts": true
+    },
+    {
+      "id": "moteAmp",
+      "match": {
+        "ids": [
+          "/Lotus/Weapons/Sentients/OperatorAmplifiers/SentTrainingAmplifier/SentAmpTrainingBarrel"
+        ]
+      },
+      "wiki": "https://wiki.warframe.com/w/Mote_Amp",
+      "clearParts": true
+    },
+    {
+      "id": "amps",
+      "match": {
+        "cat": 9,
+        "enSuffix": [
+          " Prism"
+        ]
+      },
+      "fixedPart": {
+        "key": "prism"
+      },
+      "choiceParts": [
+        {
+          "key": "scaffold",
+          "slot": "支架",
+          "paths": [
+            "/OperatorAmplifiers/Set"
+          ],
+          "nameSuffix": " Scaffold"
+        },
+        {
+          "key": "brace",
+          "slot": "曲柄",
+          "paths": [
+            "/OperatorAmplifiers/Set"
+          ],
+          "nameSuffix": " Brace"
+        }
+      ]
+    },
+    {
+      "id": "moas",
+      "match": {
+        "cat": 4,
+        "pathContains": [
+          "/MoaPetParts/"
+        ]
+      },
+      "fixedPart": {
+        "key": "model"
+      },
+      "choiceParts": [
+        {
+          "key": "core",
+          "slot": "核心",
+          "paths": [
+            "/MoaPetParts/"
+          ],
+          "nameSuffix": " Core"
+        },
+        {
+          "key": "gyro",
+          "slot": "陀螺仪",
+          "paths": [
+            "/MoaPetParts/"
+          ],
+          "nameSuffix": " Gyro"
+        },
+        {
+          "key": "bracket",
+          "slot": "脚架",
+          "paths": [
+            "/MoaPetParts/"
+          ],
+          "nameSuffix": " Bracket"
+        }
+      ]
+    },
+    {
+      "id": "hounds",
+      "match": {
+        "cat": 4,
+        "pathContains": [
+          "/ZanukaPetParts/"
+        ]
+      },
+      "fixedPart": {
+        "key": "model"
+      },
+      "choiceParts": [
+        {
+          "key": "core",
+          "slot": "核心",
+          "paths": [
+            "/ZanukaPetParts/"
+          ],
+          "nameSuffix": " Core"
+        },
+        {
+          "key": "bracket",
+          "slot": "脚架",
+          "paths": [
+            "/ZanukaPetParts/"
+          ],
+          "nameSuffix": " Bracket"
+        },
+        {
+          "key": "stabilizer",
+          "slot": "稳定器",
+          "paths": [
+            "/ZanukaPetParts/"
+          ],
+          "nameSuffix": " Stabilizer"
+        }
+      ]
+    },
+    {
+      "id": "kitguns",
+      "match": {
+        "cat": 2,
+        "pathContains": [
+          "/Barrel"
+        ]
+      },
+      "cats": [
+        1,
+        2
+      ],
+      "fixedPart": {
+        "key": "chamber"
+      },
+      "choiceParts": [
+        {
+          "key": "grip",
+          "slot": "握柄",
+          "paths": [
+            "/SUModularPrimarySet1/Handles/",
+            "/InfKitGun/Handles/InfPrimaryHandle/",
+            "/SUModularSecondarySet1/Handle/",
+            "/InfKitGun/Handles/InfSecondaryHandle/"
+          ]
+        },
+        {
+          "key": "loader",
+          "slot": "装填器",
+          "paths": [
+            "/SUModularSecondarySet1/Clip/",
+            "/InfKitGun/Clips/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zaws",
+      "match": {
+        "pathContains": [
+          "/Melee/ModularMelee"
+        ]
+      },
+      "fixedPart": {
+        "key": "strike"
+      },
+      "choiceParts": [
+        {
+          "key": "grip",
+          "slot": "握柄",
+          "paths": [
+            "/ModularMelee01/Handle/",
+            "/ModularMelee02/Handle/",
+            "/ModularMeleeInfested/Handles/"
+          ]
+        },
+        {
+          "key": "link",
+          "slot": "连接器",
+          "paths": [
+            "/Melee/ModularMelee01/Balance/"
+          ]
+        }
+      ]
+    }
+  ],
+  "prebuilt": [
+    "/Lotus/Weapons/Grineer/Melee/GrnQueenSceptre/GrnQueenSceptreWeapon",
+    "/Lotus/Weapons/Operator/Pistols/DrifterPistol/DrifterPistolPlayerWeapon",
+    "/Lotus/Weapons/Tenno/Archwing/Melee/Archsword/ArchSwordWeapon",
+    "/Lotus/Weapons/Tenno/Archwing/Primary/FoldingMachineGun/ArchMachineGun",
+    "/Lotus/Weapons/Tenno/Grimoire/TnGrimoire",
+    "/Lotus/Weapons/Tenno/LongGuns/LoginPrimary/SundialRifle",
+    "/Lotus/Weapons/Tenno/Melee/SunDialAxe/SundialAxeWeapon",
+    "/Lotus/Weapons/Tenno/Melee/Swords/UmbraKatana/UmbraKatana",
+    "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/SundialSwordBoard/SundialBoardSword",
+    "/Lotus/Weapons/Tenno/Pistol/Pistol",
+    "/Lotus/Weapons/Tenno/Pistols/SundialGun/SundialPistol",
+    "/Lotus/Weapons/Tenno/Rifle/Rifle"
+  ]
+}
